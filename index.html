@@ -56,7 +56,7 @@
         <div class="row align-items-center">
 
           <div class="col-6 col-xl-2">
-            <h1 class="mb-0 site-logo"><a href="#" class="h2 mb-0">Your Name</a></h1>
+            <h1 class="mb-0 site-logo"><a href="#" class="h2 mb-0">Khy Paradis</a></h1>
           </div>
 
           <div class="col-12 col-md-10 d-none d-xl-block">
@@ -86,20 +86,27 @@
         <div class="row">
           <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-delay="">
 
-            <img src="" alt="Image of you of something fun" class="img-fluid">
+            <img src="IMG_9543.jpg" alt="Image of you of something fun" class="img-fluid">
 
           </div>
           <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
             <div class="mb-4">
+              <h3 class="mb-3">About Me</h3>
+
               <p>
-               Who you are
+              I am a Computer Science student at 
+              <a href="https://www.sandiego.edu/" target="_blank">the University of San Diego</a>, 
+              where I focus on building intelligent systems at the intersection of AI, fintech, and product strategy. 
+              Originally from Minnesota, I am driven by complex problems that require analytical rigor, structured thinking, and disciplined execution.
               </p>
+
               <p>
-                Professional info
-               </p>
-               <p>
-                Hobbies
-               </p>
+              Professionally, I am interested in data engineering, applied AI, and product management. I enjoy designing scalable systems including building Azure data pipelines and writing SQL queries to shaping product architecture and analyzing competitive markets. My coursework in data structures, algorithms, linear algebra, and quantitative modeling has strengthened my interest in using technical systems to drive meaningful business impact.
+              </p>
+
+              <p>
+              Outside of academics and engineering, I value balance and curiosity. I play soccer, snowboard, enjoy backpacking and traveling, read regularly, and listen to classic rock. I am especially drawn to experiences that challenge me, whether that means exploring a new country, solving a complex technical problem, or building something from the ground up.
+              </p>
 
 
             </div>
@@ -120,40 +127,54 @@
             <h2 class="section-title mb-3" data-aos="fade-up" data-aos-delay="">Projects</h2>
           </div>
         </div>
+
         <div class="row">
+          
+          <!-- LEFT COLUMN (IMAGES) -->
           <div class="col-lg-6 mb-5" data-aos="fade-up" data-aos-delay="">
-          
-            <img src="" alt="Image of your project" class="img-fluid">
-          
+            <div class="mb-3">
+              <img src="BirthdayGraph.png"
+                  alt="Birthday paradox probability graph"
+                  class="img-fluid rounded shadow mb-3">
+
+              <img src="BirthdayOutput.png"
+                  alt="Birthday simulation output table"
+                  class="img-fluid rounded shadow">
+            </div>
           </div>
+
+          <!-- RIGHT COLUMN (TEXT) -->
           <div class="col-lg-5 ml-auto" data-aos="fade-up" data-aos-delay="100">
             <div class="mb-4">
-              <h3>Project Title</h3>
+              <h3>Birthday Paradox Simulation</h3>
+
               <p>
-               Motivation of the project
-              </p>
-              <p>
-              Functional requirements/what the project does
-              </p>
-              <p>
-              Project design
-              </p>
-              <p>
-              Implementation
+                The Birthday Paradox explores a surprising statistical phenomenon: in a group of just 23 people, there is more than a 50% chance that at least two individuals share the same birthday. While this feels counterintuitive at first glance, the probability increases rapidly as group size grows. This project models that probability using computational simulation rather than pure mathematical proof.
               </p>
 
+              <p>
+                <strong>Functional Requirements:</strong> The program simulates groups ranging from 5 to 100 people (in increments of 5) and runs multiple trials for each group size. For each trial, birthdays are randomly generated and checked for duplicates. The program calculates and prints the percentage of trials in which at least two people share a birthday, producing a formatted probability table that demonstrates how likelihood increases with group size.
+              </p>
+
+              <p>
+                <strong>Implementation:</strong> I worked extensively on the <em>Experiment</em> and <em>Trial</em> classes, ensuring simulation logic was cleanly separated and responsibilities were well-defined. A key technical challenge was correctly implementing the random number generator (RNG). Rather than creating multiple random instances, I refactored the design so a single RNG was instantiated at the simulation level and used throughout the program. This improved randomness integrity and aligned with clean architecture principles. I also refactored the codebase to improve readability, reduce duplication, and maintain short, single-responsibility methods.
+              </p>
+
+              <p>
+                <strong>What I Learned:</strong> This project strengthened my understanding of object-oriented design, simulation modeling, and architectural decision-making. It reinforced the importance of clean code, structured debugging, and thoughtful system design — even in programs that initially appear simple.
+              </p>
+
+              <p>
+                View the full source code on my 
+                <a href="https://github.com/YOUR-USERNAME/YOUR-REPO" target="_blank">GitHub repository</a>.
+              </p>
 
             </div>
-
-            
-
           </div>
+
         </div>
       </div>
-      
-
     </section>
-
 
     <section class="site-section" id="contact-section" data-aos="fade">
       <div class="container">
@@ -171,7 +192,7 @@
           <div class="col-md-12 text-center">
             <p class="mb-0">
               <span class="icon-mail_outline d-block h4 text-primary"></span>
-              <span>email address</span>
+              <span>kparadis@sandiego.edu</span>
             </p>
           </div>
           
@@ -181,6 +202,17 @@
               <a href="">Resume</a>
             </p>
           </div>
+
+          <div class="col-md-12 text-center">
+            <p class="mb-0">
+              <span class="icon-linkedin d-block h4 text-primary"></span>
+              <a href="https://linkedin.com/in/khy-paradis" target="_blank">
+                LinkedIn
+              </a>
+            </p>
+          </div>
+
+          
         </div>
 
       </div>
